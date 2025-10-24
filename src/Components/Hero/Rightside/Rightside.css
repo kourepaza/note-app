@@ -1,0 +1,44 @@
+.history {
+  flex: 1;
+  min-width: 300px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease-in-out;
+  color: #fff;
+  height: 15%;
+}
+
+.history:hover {
+  transform: scale(1.01);
+}
+
+.yournote {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.yournote:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+.yournote .title {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.yournote .date {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}

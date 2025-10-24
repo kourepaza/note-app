@@ -1,0 +1,26 @@
+.Hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  max-width: 1200px;
+  height: 100vh; /* کل ارتفاع صفحه */
+  margin: 0 auto;
+  padding: 30px 0;
+  box-sizing: border-box;
+  gap: 30px;
+}
+
+.Hero > * {
+  flex: 1;
+  min-width: 350px;
+}
+
+/* در موبایل زیر هم برن */
+@media (max-width: 900px) {
+  .Hero {
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+  }
+}
