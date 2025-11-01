@@ -3,12 +3,12 @@ import Leftside from './Leftside/Leftside';
 import Rightside from './Rightside/Rightside';
 
 
-function Hero(){
+function Hero({noteList,addNote}){
     return(
         <div className="Hero">
             
-            <Leftside/>
-            <Rightside/>
+            <Leftside addNote={addNote}/>
+            <Rightside noteList={noteList}/>
         </div>
     )
 }

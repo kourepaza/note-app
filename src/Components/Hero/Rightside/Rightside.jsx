@@ -1,12 +1,14 @@
 import './Rightside.css'
 
-function Rightside(){
+function Rightside({noteList}){
     return(
         <div className="history">
-            <div className="yournote">
-                <span className="title">Title</span>
-                <span className="date">2025/08/20</span>
+            {noteList.map((note)=>(
+            <div key={note.id} className="yournote">
+                <span className="title">{note.title}</span>
+                <span className="date">{new Date().toLocaleDateString()}</span>
             </div>
+             ))}
         </div>
     )
 }

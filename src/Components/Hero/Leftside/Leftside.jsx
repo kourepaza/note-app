@@ -4,23 +4,24 @@ import './Leftside.css'
 
 
 
-function Leftside(){
+function Leftside({addNote}){
      const [title,setTitle]=useState("")
     const [description,setDescription]=useState("")
 
     const submitHandler=(e)=>{
         e.preventDefault();
         const newNote={
-            title:e.target.title.value,
-            description:e.target.description.value,
+            title,
+            description,
             id:new Date().toISOString(),
             isFinished:false,
         };
+        addNote((prevNotes)=>[...prevNotes ,newNote])
         setTitle("");
         setDescription("");
     }
     return(
-       <form action="" className='form'>
+       <form onSubmit={submitHandler} className='form'>
         <h2> Add Your Note</h2>
 
         <div className="content">
