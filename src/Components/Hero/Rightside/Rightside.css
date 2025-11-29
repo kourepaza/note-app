@@ -70,3 +70,37 @@ button.delete:active {
   transform: scale(0.97);
   box-shadow: 0 0 8px rgba(255, 0, 0, 0.2);
 }
+
+.done-button {
+  background-color: #3bb64a;     
+  color: white;
+  border: none;
+  outline: none;                 
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.15s ease;
+}
+
+.done-button:hover {
+  background-color: #34a142;     
+  transform: translateY(-2px);   
+}
+
+.done-button:active {
+  transform: scale(0.95);        
+}
+
+.done-button:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.done-button i {
+  font-size: 14px;
+}
